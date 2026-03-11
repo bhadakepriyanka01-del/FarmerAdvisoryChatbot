@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Farmer Advisory Chatbot</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Farmer Icon -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-tractor"></i> Farmer Advisory Chatbot</h1>
+
+<!-- LOGIN PAGE -->
+
+<div id="loginPage">
+
+<h2><i class="fa-solid fa-seedling"></i> Farmer Login</h2>
+
+<input type="email" id="email" placeholder="Enter Email">
+
+<input type="text" id="mobile" placeholder="Enter Mobile Number">
+
+<input type="password" id="password" placeholder="Enter Password">
+
+<button onclick="login()">Login</button>
+
+</div>
+
+
+<!-- CHATBOT PAGE -->
+
+<div id="chatPage" style="display:none;">
+
+<div id="chatbox"></div>
+
+<input type="text" id="userInput" placeholder="Ask about crops, pests, fertilizer">
+
+<button onclick="sendMessage()">Send</button>
+
+<button onclick="startVoice()">
+<i class="fa-solid fa-microphone"></i>
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
